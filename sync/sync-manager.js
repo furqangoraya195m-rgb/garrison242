@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   // Paste the deployed Google Apps Script Web App /exec URL here.
-  const ENDPOINT = 'PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE';
+  const ENDPOINT = 'https://script.google.com/macros/s/AKfycbzewXz8IafRTS-zYccSXZnaFY3cum9lUBPHv8W6l-UetyC2bNMG-6iKRYrNIUOCcAI9/exec';
   const BATCH_SIZE = 300;
 
   function endpointReady() {
